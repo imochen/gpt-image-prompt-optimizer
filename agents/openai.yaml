@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image Prompt Optimizer"
+  short_description: "Optimize reliable GPT Image 2 prompts"
+  default_prompt: "Use $gpt-image-prompt-optimizer to refine my image idea in fidelity mode."

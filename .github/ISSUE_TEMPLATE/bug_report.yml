@@ -1,0 +1,36 @@
+name: Prompt behavior bug
+description: Report reproducible output that violates the Skill contract.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not include private prompts, credentials, personal images, or confidential brand assets.
+  - type: textarea
+    id: request
+    attributes:
+      label: User request
+      description: Provide a minimal, sanitized request that reproduces the behavior.
+      placeholder: Use $gpt-image-prompt-optimizer to...
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Actual output
+      description: Paste the relevant sanitized output.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Explain which documented behavior or constraint should apply.
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: Commit hash or release tag, if known.

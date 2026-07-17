@@ -1,0 +1,39 @@
+name: Improvement proposal
+description: Propose a focused prompt workflow, pattern, or documentation improvement.
+title: "[Proposal]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe the image-prompt workflow that is not handled well today.
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example request
+      description: Provide a concrete, sanitized user request.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Proposed behavior
+      description: Describe the desired output or decision rule.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - Prompt pattern
+        - Model capability or setting
+        - Output contract
+        - Documentation
+        - Other
+    validations:
+      required: true
