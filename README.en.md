@@ -123,7 +123,7 @@ When prompt behavior changes, test exact copy, multi-reference edits, transparen
 
 ## Sources And Freshness
 
-Model-sensitive boundaries are based on OpenAI's official [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation), [GPT Image 2 model page](https://developers.openai.com/api/docs/models/gpt-image-2), and [GPT Image prompting guide](https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide). They were last reviewed on 2026-07-17.
+Model-sensitive boundaries are based on OpenAI's official [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation), [GPT Image 2 model page](https://developers.openai.com/api/docs/models/gpt-image-2), and [GPT Image prompting guide](https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide). They were last reviewed on 2026-07-20.
 
 OpenAI model capabilities and API constraints can change. Model-fact updates should cite official documentation and update `references/gpt-image-2-capabilities.md` in the same pull request.
 

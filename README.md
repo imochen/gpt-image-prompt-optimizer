@@ -123,7 +123,7 @@ python3 ~/.codex/skills/.system/skill-creator/scripts/quick_validate.py .
 
 ## 知识来源与时效
 
-模型相关边界基于 OpenAI 官方的 [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation)、[GPT Image 2 model page](https://developers.openai.com/api/docs/models/gpt-image-2) 和 [GPT Image prompting guide](https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide)。相关内容最后核对于 2026-07-17。
+模型相关边界基于 OpenAI 官方的 [Image generation guide](https://developers.openai.com/api/docs/guides/image-generation)、[GPT Image 2 model page](https://developers.openai.com/api/docs/models/gpt-image-2) 和 [GPT Image prompting guide](https://developers.openai.com/cookbook/examples/multimodal/image-gen-models-prompting-guide)。相关内容最后核对于 2026-07-20。
 
 OpenAI 的模型能力和 API 约束可能变化。提交模型事实更新时，应优先引用官方文档并同步更新 `references/gpt-image-2-capabilities.md`。
 

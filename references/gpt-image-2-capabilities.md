@@ -1,6 +1,6 @@
 # GPT Image 2 Capabilities
 
-Use this reference for model-sensitive requests. Treat it as a concise operational summary, not as a substitute for current official documentation. Last verified against the sources below on 2026-07-17.
+Use this reference for model-sensitive requests. Treat it as a concise operational summary, not as a substitute for current official documentation. Last verified against the sources below on 2026-07-20.
 
 ## Supported Workflows
 
